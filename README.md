@@ -2,7 +2,7 @@
 
 This repository contains Ansible configuration files for automating server management and deployment tasks. The project demonstrates Infrastructure as Code (IaC) principles using Ansible playbooks and inventory management.
 
-## Project Structure
+## Project Structures
 
 ```
 ansible-config-mgt/

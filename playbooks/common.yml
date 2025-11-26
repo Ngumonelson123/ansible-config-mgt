@@ -21,5 +21,5 @@
     - name: Add a README file
       copy:
         dest: /opt/tools/README.txt
-        content: "This Ubuntu server is managed by Ansible."
+        content: "This Ubuntu server is managed automatically via Jenkins + Ansible!"
 
